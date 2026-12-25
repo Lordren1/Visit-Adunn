@@ -3,6 +3,9 @@ import { dashboardStats } from "@/lib/dashboard/mockData";
 import { Icon } from "@iconify/react";
 import Link from "next/link";
 import StatCard from "../components/dashboard/StatCard";
+import RecentEnquiries from "../components/dashboard/RecentEnquiries";
+import QuickActions from "../components/dashboard/QuickActions";
+import RecentActivity from "../components/dashboard/RecentActivity";
 
 export default function DashboardPage() {
   return (
@@ -119,6 +122,11 @@ export default function DashboardPage() {
         </div>
       </section>
 
+      <RecentEnquiries />
+      <section className="grid gap-6 xl:grid-cols-2">
+        <QuickActions />
+        <RecentActivity />
+      </section>
     </div>
   );
 }
